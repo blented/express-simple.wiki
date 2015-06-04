@@ -1,5 +1,5 @@
 
-# Set up a Project at Google.
+### Set up a Project at Google.
 Go to [Google Developer Console](https://console.developers.google.com/project) and "Create Project". Follow the steps.  
 In the project, head to the "Credentials" tab; under OAuth, "Create new Key". This will create a Client ID, Client Key and a redirect URI. These will have to be given to your Google Strategy.
 
