@@ -13,7 +13,7 @@ See code in `index.js`. In the call to `passport.use(new Google Strategy...` the
 
 #Set up routes
 
-The Google strategy requires two routes :one to the Google login, and one to back from Google to our app. By convention, the first route is put in `/auth/google`; the return callback should be equivalent to the URI configured in the Google Developer Console (in this case `/loginCallback`). Having a Callback not registered in the Google Project will lead to an error.
+The Google strategy requires two routes :one to the Google login, and one to back from Google to our app. By convention, the first route is put in `/auth/google`; the return callback should be equivalent to the URI configured in the Google Developer Console (in this case `/loginCallback` - this is set in `config.js`). Having a Callback not registered in the Google Project will lead to an error.
 
 Passport will also want a call to `passport.serializeUser` and `passport.deserializeUser`
 
