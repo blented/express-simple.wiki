@@ -10,7 +10,7 @@ In case a library has not been loaded in yet `npm install passport passport-goog
 # Configure the Google Passport Strategy
 
 Passport wants to know what sort of authentication strategy to use. This wil look like: 
-    ```passport.use(new GoogleStrategy
+       passport.use(new GoogleStrategy
 	({
 	clientID        : GOOGLE_CLIENT_ID,
 	clientSecret    : GOOGLE_CLIENT_SECRET,
